@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-labelledby="title description">
+  <title id="title">ImNesk</title>
+  <desc id="description">Nombre en blanco sobre fondo negro con una ilustración geométrica de código en ámbar.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" x2="960" y1="0" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#161714"/>
+      <stop offset="1" stop-color="#242015"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#F8CA71" opacity=".23"/>
+    </pattern>
+    <radialGradient id="glow">
+      <stop stop-color="#EDAA44" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#EDAA44" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="amber" x1="620" x2="850" y1="72" y2="256" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE7AE"/>
+      <stop offset="1" stop-color="#EDAA44"/>
+    </linearGradient>
+    <clipPath id="frame">
+      <rect width="960" height="320" rx="18"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path d="M0 0h960v320H0z" fill="url(#background)"/>
+    <path d="M512 0h448v320H512z" fill="url(#grid)"/>
+    <ellipse cx="751" cy="160" rx="218" ry="175" fill="url(#glow)"/>
+    <path d="M0 44h496m-15 232H0m552 0h408M577 44h383" stroke="#E4C681" stroke-opacity=".20"/>
+    <path d="M70 115h45m-45 0v9m45-9v9" fill="none" stroke="#F8C774" stroke-width="2"/>
+    <text x="66" y="214" fill="#FFF8EA" font-family="system-ui, Segoe UI, sans-serif" font-size="110" font-weight="800" letter-spacing="-6">Im<tspan fill="#FFD282">Nesk</tspan></text>
+    <g fill="none" transform="translate(744 160)">
+      <circle r="126" stroke="#F8C774" stroke-opacity=".29" stroke-dasharray="2 7"/>
+      <ellipse rx="186" ry="67" transform="rotate(-27)" stroke="#F8C774" stroke-opacity=".48"/>
+      <ellipse rx="186" ry="67" transform="rotate(27)" stroke="#F8C774" stroke-opacity=".23"/>
+    </g>
+    <path d="m744 55 91 52v106l-91 52-91-52V107z" fill="#191812" stroke="url(#amber)" stroke-width="2"/>
+    <path d="M744 67l81 46v94l-81 46-81-46v-94z" fill="none" stroke="#EDAA44" stroke-opacity=".28"/>
+    <g fill="none" stroke="url(#amber)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m714 141-25 19 25 19m60-38 25 19-25 19m-17-48-26 58"/>
+    </g>
+    <circle cx="895" cy="65" r="5" fill="#FFD282"/>
+    <circle cx="595" cy="247" r="4" fill="#FFD282"/>
+    <path d="M884 243h16m-8-8v16M592 81h14m-7-7v14" stroke="#F8C774" stroke-opacity=".73"/>
+  </g>
+  <rect x=".5" y=".5" width="959" height="319" rx="17.5" fill="none" stroke="#E4C681" stroke-opacity=".38"/>
+</svg>
