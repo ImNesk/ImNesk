@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-labelledby="title description">
+  <title id="title">ImNesk</title>
+  <desc id="description">Nombre en blanco, con una cuadrícula y trazos luminosos animados en violeta, rosa y cian.</desc>
+  <defs>
+    <linearGradient id="frame" x1="0" x2="960" y1="0" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#AC79FF"/>
+      <stop offset=".48" stop-color="#F34FBF"/>
+      <stop offset="1" stop-color="#5EEBFF"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" x2="0" y1="14" y2="306" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#120B28"/>
+      <stop offset="1" stop-color="#090B1D"/>
+    </linearGradient>
+    <radialGradient id="violet">
+      <stop stop-color="#7026F4" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#7026F4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyan">
+      <stop stop-color="#00B7DF" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#00B7DF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M0 28V0h28" fill="none" stroke="#AC95EC" stroke-opacity=".22"/>
+      <circle cx="0" cy="0" r="1.5" fill="#CFB6FF" opacity=".52"/>
+    </pattern>
+    <clipPath id="window">
+      <rect x="3" y="3" width="954" height="314" rx="18"/>
+    </clipPath>
+    <style>
+      .trace { stroke-dasharray: 52 740; animation: travel 4s linear infinite; }
+      .trace-return { --distance: -496; stroke-dasharray: 36 460; animation: travel 5.5s linear infinite reverse; }
+      .pulse { animation: pulse 2.4s ease-in-out infinite alternate; }
+      .pulse-late { animation-delay: -1.3s; }
+      @keyframes travel { to { stroke-dashoffset: var(--distance, -792); } }
+      @keyframes pulse { from { opacity: .35; } to { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) {
+        .trace, .trace-return, .pulse { animation: none; }
+      }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="958" height="318" rx="21" fill="url(#frame)"/>
+  <g clip-path="url(#window)">
+    <path d="M0 0h960v320H0z" fill="url(#panel)"/>
+    <ellipse cx="187" cy="142" rx="390" ry="260" fill="url(#violet)"/>
+    <ellipse cx="829" cy="195" rx="326" ry="225" fill="url(#cyan)"/>
+    <path d="M0 0h960v320H0z" fill="url(#grid)" opacity=".55"/>
+
+    <g fill="none" stroke-width="2" stroke-linejoin="round">
+      <path d="M0 72h133l43 43h70l27-27h214l38-38h435" stroke="#AA83FF" opacity=".48"/>
+      <path d="M0 246h216l36-36h71l31 31h227l53-53h77l30 30h219" stroke="#72E9FF" opacity=".47"/>
+      <path d="M0 107h87l51 51h101m481 5h90l48-48h102M0 278h169m628-14h163" stroke="#DBA2FF" opacity=".27"/>
+      <path class="trace" d="M0 72h133l43 43h70l27-27h214l38-38h435" stroke="#F59BFC" stroke-width="5" stroke-linecap="round"/>
+      <path class="trace-return" d="M0 246h216l36-36h71l31 31h227l53-53h77l30 30h219" stroke="#89F7FF" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <g fill="none" stroke-width="2">
+      <path d="M393 66h-76l-32 32v124l32 32h76m174-188h76l32 32v124l-32 32h-76" stroke="url(#frame)" opacity=".84"/>
+      <path class="pulse" d="M267 116h-27v-15m453 103h27v15" stroke="#F5A5FF" stroke-width="3"/>
+    </g>
+    <rect x="302" y="103" width="356" height="114" rx="12" fill="#100D27" fill-opacity=".92"/>
+    <text x="480" y="186" text-anchor="middle" fill="#FAF6FF" font-family="ui-monospace, Consolas, monospace" font-size="86" font-weight="800" letter-spacing="-5">ImNesk</text>
+    <g fill="#F6AAFF" class="pulse">
+      <circle cx="176" cy="115" r="4"/>
+      <path d="M127 183h5v5h-5zM218 62h5v5h-5z"/>
+    </g>
+    <g fill="#8CF6FF" class="pulse pulse-late">
+      <circle cx="741" cy="218" r="4"/>
+      <path d="M776 131h5v5h-5zM842 200h5v5h-5z"/>
+    </g>
+    <g fill="none" stroke="url(#frame)" stroke-width="2">
+      <path d="M28 52V28h24m856 0h24v24M28 268v24h24m856 0h24v-24"/>
+      <path d="M451 277h17m7 0h10m7 0h17"/>
+    </g>
+  </g>
+</svg>
