@@ -4,8 +4,13 @@
 
 ## Proyectos
 
-### [Clean-Golf-Yeard](https://github.com/ImNesk/Clean-Golf-Yeard)
+<p align="center">
+  <a href="https://github.com/ImNesk/Clean-Golf-Yeard"><img src="./project-clean-golf.svg" width="48%" alt="Clean-Golf-Yeard · Scripts en Lua"></a>
+  <a href="https://github.com/ImNesk/Aimbot-and-ESP-Universal"><img src="./project-aimbot-esp.svg" width="48%" alt="Aimbot-and-ESP-Universal"></a>
+</p>
 
-Colección de scripts en **Lua**.
+<p align="center">
+  <a href="https://github.com/ImNesk?tab=repositories">Ver todos los repositorios ↗</a>
+</p>
 
-[Ver todos los repositorios ↗](https://github.com/ImNesk?tab=repositories)
+<img src="./profile-divider.svg" alt="" width="960">

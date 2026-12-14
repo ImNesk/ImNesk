@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="180" viewBox="0 0 460 180">
+  <defs>
+    <linearGradient id="surface" x2="1" y2="1">
+      <stop stop-color="#181914"/>
+      <stop offset="1" stop-color="#252014"/>
+    </linearGradient>
+    <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r=".75" fill="#FFD282" opacity=".22"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="458" height="178" rx="14" fill="url(#surface)" stroke="#76603B" stroke-width="2"/>
+  <rect x="326" y="64" width="113" height="93" rx="6" fill="url(#grid)"/>
+  <path d="M25 25h28m-28 0v12" fill="none" stroke="#FFD282" stroke-width="2"/>
+  <path d="M411 36h17v17m0-17-20 20" fill="none" stroke="#FFD282" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="26" y="91" fill="#FFF8EA" font-family="system-ui, Segoe UI, sans-serif" font-size="29" font-weight="750">Clean-Golf-Yeard</text>
+  <text x="27" y="129" fill="#FFD282" font-family="system-ui, Segoe UI, sans-serif" font-size="21">Scripts en Lua</text>
+  <g fill="none" stroke="#F0BE67" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M379 140V76l31 10-31 13" stroke-width="2.5"/>
+    <ellipse cx="379" cy="140" rx="27" ry="7" stroke-opacity=".62"/>
+    <circle cx="347" cy="133" r="3" fill="#F0BE67"/>
+  </g>
+</svg>
